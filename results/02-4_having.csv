@@ -1,0 +1,3 @@
+﻿sales_dept_id,sales_dept_name,sales_region,transaction_count,total_quantity,total_sales_amount,avg_sales_amount
+D04,호남영업팀,호남,26,1661,34490967,1326575.65
+D03,영남영업팀,영남,25,1611,32079491,1283179.64
